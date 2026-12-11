@@ -45,6 +45,6 @@
 We help startups, clinics, logistics companies, fitness studios and growing businesses in the USA, Australia and Canada replace phone-and-DM bookings with systems that run themselves.
 
 
-📧 syncvantasolutions@gmail.com
+📧 info@syncvantasolutions.com
 🌐 [syncvantasolutions.com](https://syncvantasolutions.com)
 
