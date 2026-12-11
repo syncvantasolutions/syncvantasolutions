@@ -3,13 +3,19 @@
 </p>
 
 
+
+
 <h1 align="center">SyncVanta Solutions</h1>
+
+
 
 
 <p align="center">
   <strong>The Future, In Sync.</strong><br/>
   Custom software, AI automation and digital products for growing businesses.
 </p>
+
+
 
 
 <p align="center">
@@ -20,7 +26,11 @@
 </p>
 
 
+
+
 ## What we build
+
+
 
 
 - **Custom websites & web apps** — fast, modern, built to convert
@@ -31,20 +41,31 @@
 - **SEO & digital marketing** — get found by the right customers
 
 
+
+
 ## Featured demos
 
-- **[SVS Clinic — AI Receptionist & Smart Booking Portal](https://syncvantasolutions.github.io/svs-clinic-booking-portal/)**
+
+- **[SVS Clinic — AI Receptionist & Smart Booking Portal](https://svs-clinic-demo.netlify.app/)**
   Smart appointment booking system for clinics, with patient portal and AI-assisted front desk.
-- **[SVS E-Commerce — Smart eCommerce Platform](https://syncvantasolutions.github.io/svs-ecommerce/)**
+- **[SVS E-Commerce — Smart eCommerce Platform](https://svs-ecommerce-demo.netlify.app/)**
   Custom eCommerce website demo with product catalog, smart search, cart and checkout, order tracking and admin portal — fully customizable for any business.
+
+
 
 
 ## Work with us
 
 
+
+
 We help startups, clinics, logistics companies, fitness studios and growing businesses in the USA, Australia and Canada replace phone-and-DM bookings with systems that run themselves.
+
+
 
 
 📧 info@syncvantasolutions.com
 🌐 [syncvantasolutions.com](https://syncvantasolutions.com)
+
+
 
